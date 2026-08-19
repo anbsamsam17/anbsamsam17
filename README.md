@@ -2,7 +2,11 @@
 
 **Senior Data Engineer · Machine Learning · RAG · LLM · MLOps** · Bordeaux, France
 
-I build the neural networks that turn partial Floating Car Data into all-vehicle traffic flow, calibrated against permanent and temporary road sensors and deployed across 23 territories. I own that chain end to end: eight years of data engineering and machine learning in one domain, from raw ingestion through model serving. The repositories below are public engineering work; headline numbers there come with a reproducible harness and a confidence interval.
+Machine learning engineer for eight years, all of them in road traffic and mobility. An exchange year at UC Berkeley pulled me into data analysis, and a research internship at Lawrence Berkeley National Lab (US Department of Energy) confirmed it. I then spent four years at IFPEN as an ML research engineer on French and European programs: traffic flow and emissions models for SAM, the national autonomous-vehicle program, and a transport-mode classifier serving ~20,000 users of the GECO Air app.
+
+Today, at a traffic analytics company owned by the Vinci Group, I build the neural networks that turn partial Floating Car Data into all-vehicle traffic flow, calibrated against road sensors and deployed across 23 territories. I own that chain end to end, raw ingestion through model serving, and as the in-house AI referent I help the team get real work out of AI.
+
+The last two years added a second craft on top of the first: RAG, agent orchestration, MCP, LLMOps and evals, learned by shipping the repositories below and holding them to the standard of my traffic models. My ambition is simple: bring the statistical rigor of production ML to LLM systems. Every headline number here comes with a reproducible harness and a confidence interval; if I quote a number, I measured it.
 
 ---
 
