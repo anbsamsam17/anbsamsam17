@@ -20,11 +20,15 @@ A six-stage pipeline from raw production logs to a validated evaluation dataset:
 
 Human-vs-judge agreement: **Cohen's κ 0.804**, CI95 [0.652, 0.933], with 0.870 on task type. I measure agreement double-blind; the judge never sees the human label. The gate blocked my first run at κ 0.263; I rewrote the annotation guideline and re-measured. I report that sequence as it happened, not as a controlled A/B. 677 offline tests, 6 ADRs.
 
+<!-- DEMO: glisser github-videos/evalgen-demo.mp4 ici (editeur web), puis supprimer ce commentaire -->
+
 #### [multi-agent-orchestrator](https://github.com/AnbriSamir/multi-agent-orchestrator)
 
 An LLM agent orchestrator built as production-grade infrastructure: LangGraph planner-executor, a fail-closed race-safe tool registry, an HMAC-authenticated human-in-the-loop gate, Redis/Qdrant memory.
 
 Worst-case execution is **96 node runs against a pinned ceiling of 229**, and a test fails the build if that bound moves. Deterministic replay rebuilds any run span by span from its trace. Stored memory re-enters prompts as quarantined untrusted content, and the quarantine holds even when that content forges its own closing tag. 255 offline tests, 7 ADRs.
+
+<!-- DEMO: glisser github-videos/orchestrator-demo.mp4 ici (editeur web), puis supprimer ce commentaire -->
 
 #### [hybrid-rag-pipeline](https://github.com/AnbriSamir/hybrid-rag-pipeline)
 
@@ -32,17 +36,23 @@ Hybrid retrieval with the full chain: dense Qdrant plus sparse BM25, hand-writte
 
 Citation attribution: **1.000 (55/55)**, faithfulness 0.981. I compared four retrieval configs on recall@k, nDCG, and MRR with paired bootstrap CI95; deltas inside the interval stay labeled non-significant. The LangGraph corrective loop fired 0 times in 50 runs; I publish that as a non-gain. 370 offline tests, 9 ADRs.
 
+<!-- DEMO: glisser github-videos/rag-demo.mp4 ici (editeur web), puis supprimer ce commentaire -->
+
 #### [machine-learning-traffic-redressement-platform](https://github.com/AnbriSamir/machine-learning-traffic-redressement-platform)
 
 The full-stack ML platform behind the traffic redressement: neural networks with custom multi-quantile losses, statistical evaluation with bootstrap CI95 and paired McNemar, bit-exact reproducible builds, Next.js + FastAPI + Docker.
 
 Measured on Saint-Étienne sensor data: **82.5% of predictions within ±15%**, R² 0.88, GEH under 5 on 98.4% of cases, with comparable results across 23 territories. 509 tests.
 
+<!-- DEMO: glisser github-videos/traffic-ml-demo.mp4 ici (editeur web), puis supprimer ce commentaire -->
+
 ---
 
 ### Also on this profile
 
 **[Strofe_ProspectionAgent](https://github.com/AnbriSamir/Strofe_ProspectionAgent)**: a side project, an autonomous B2B prospecting agent for carbon-assessment (BEGES) consulting. LLM email drafting, a multi-API data pipeline, GitHub Actions scheduling, a deduplicated and scored mirror of public registries.
+
+<!-- DEMO: glisser github-videos/glan-demo.mp4 ici (editeur web), puis supprimer ce commentaire -->
 
 ---
 
