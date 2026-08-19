@@ -12,7 +12,7 @@ The last two years added a second craft on top of the first: RAG, agent orchestr
 
 ### Featured work
 
-Two of these repositories close one MLOps loop: multi-agent-orchestrator emits typed TraceSpans, Eval-dataset-generator mines those spans into a labeled dataset, and that dataset scores the next orchestrator build.
+These three projects run as one loop. The Multi-Agent Orchestrator executes my daily LLM workflows and records every decision as typed trace spans. The Eval Dataset Generator mines those production traces into labeled, provenance-stamped eval datasets, gated on measured human agreement (Cohen's κ 0.804). Those datasets score the next orchestrator build and set the bar for the Hybrid RAG's own eval harness, the same retrieval pipeline that grounds my LLM answers in my own work corpus. Each tool feeds the next: the agents produce the traces, the traces become the benchmark, and I ship only what passes it.
 
 #### [Eval-dataset-generator](https://github.com/AnbriSamir/Eval-dataset-generator)
 
